@@ -14,8 +14,8 @@
   3. …(function)
   4. // private  
 * Naming:  
- * public/protected - use ```PascalCase```
- * private - use ```camelCase```
+ * public - use ```PascalCase```
+ * protected/private - use ```camelCase```
  * readonly(enum/const/static readonly) - use ```ALL_CAPITAL_LETTER```
 
 ## Function Block
@@ -90,9 +90,7 @@ namespace FolderName
     
     // protected
     // for something
-    protected int ProtectedNormal;
-    protected int ProtectedNormalA{ get; set; }
-    protected int ProtectedNormalB{ get { return privateNormal; } private set { privateNormal = value; } }
+    protected int protectedNormal;
     
     // Unity Function
     // do init parameter
