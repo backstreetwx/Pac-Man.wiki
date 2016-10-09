@@ -88,10 +88,6 @@ namespace FolderName
     // for someting
     public enum PUB_ENUM { ONE, TWO, THREE };
     
-    // protected
-    // for something
-    protected int protectedNormal;
-    
     // Unity Function
     // do init parameter
     void Start ()
@@ -122,6 +118,10 @@ namespace FolderName
     {
       
     }
+
+    // protected
+    // for something
+    protected int protectedNormal;
     
     // private
     // for something
